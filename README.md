@@ -1,7 +1,8 @@
 # TripleTen
 
-Repositorio único para los proyectos y ejercicios del programa de Desarrollo Web.
+Ejercicios y proyectos del programa de Desarrollo Web, organizados por sprint.
 
-## Estructura
+## Proyectos
 
-- `sprint-02-coffeeshop/`: landing page de Triple Espresso.
+- `sprint-02/coffeeshop/`: encabezado de la página Triple Espresso.
+- `sprint-03/coffeeshop/`: página completa con formulario de reserva y pie de página.

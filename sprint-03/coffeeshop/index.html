@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Triple Espresso: café de especialidad y un espacio para estudiar en Triple Peaks."
+    />
+    <title>Triple Espresso</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="styles/normalize.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Noto+Serif:ital,wght@0,400;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <nav class="nav">
+        <img
+          class="logo"
+          src="images/logo_coffeeshop_dark.svg"
+          alt="Logotipo de Triple Espresso"
+        />
+        <ul class="nav-links">
+          <li><a class="nav-link" href="#reservation">Reservar una mesa</a></li>
+          <li><a class="nav-link" href="#contacts">Contactos</a></li>
+        </ul>
+      </nav>
+      <h1 class="header-title">
+        <span class="span-accent">Café de especialidad</span>
+        en Triple Peaks
+      </h1>
+      <p class="header-description">
+        ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos café
+        para darte energía y motivar tu creatividad.
+      </p>
+      <img
+        class="header-image"
+        src="images/inside_coffee_shop.png"
+        alt="Interior de la cafetería Triple Espresso"
+      />
+      <div class="header-info">
+        <div class="header-hours">
+          <p class="info-text">Horario:</p>
+          <p class="info-text">Lunes a Viernes (de 10:00h a 19:00h)</p>
+          <p class="info-text">Sábados y Domingos (de 11:00h a 18:00h)</p>
+        </div>
+        <p class="info-text">Avenida del Éxito 200, Ciudad Triple Peaks</p>
+      </div>
+    </header>
+    <main class="content">
+      <section class="reservation" id="reservation">
+        <h2 class="reservation__title">Reservar una mesa</h2>
+        <form class="reservation__form form">
+          <fieldset class="form__fieldset">
+            <label class="form__label" for="guest-name">Nombre *</label>
+            <input
+              class="form__input"
+              id="guest-name"
+              type="text"
+              placeholder="Nombre"
+              required
+            />
+
+            <label class="form__label" for="guest-count"
+              >Número de comensales *</label
+            >
+            <input
+              class="form__input"
+              id="guest-count"
+              type="number"
+              min="1"
+              max="8"
+              placeholder="1-8"
+              required
+            />
+
+            <label class="form__label" for="reservation-date"
+              >Fecha y hora *</label
+            >
+            <input
+              class="form__input"
+              id="reservation-date"
+              type="datetime-local"
+              required
+            />
+
+            <label class="form__label" for="guest-email"
+              >Tu correo electrónico *</label
+            >
+            <input
+              class="form__input"
+              id="guest-email"
+              type="email"
+              placeholder="email@email.com"
+              required
+            />
+          </fieldset>
+
+          <button class="form__button" type="submit">Reservar una mesa</button>
+
+          <label class="form__label form__label_type_checkbox">
+            <input class="form__checkbox" type="checkbox" required />
+            Acepto los términos de uso
+          </label>
+        </form>
+      </section>
+    </main>
+    <footer class="footer" id="contacts">
+      <div class="footer__circle"></div>
+      <div class="footer__content">
+        <img
+          class="logo"
+          src="images/logo_coffeeshop_light.svg"
+          alt="Logotipo de Triple Espresso"
+        />
+        <div class="footer__social">
+          <h2 class="footer__social-heading">Redes sociales</h2>
+          <ul class="footer__list">
+            <li>
+              <a class="footer__social-link" href="#">
+                <img
+                  class="footer__social-icon"
+                  src="images/facebook_white.svg"
+                  alt=""
+                />
+                Facebook
+              </a>
+            </li>
+            <li>
+              <a class="footer__social-link" href="#">
+                <img
+                  class="footer__social-icon"
+                  src="images/instagram_white.svg"
+                  alt=""
+                />
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copyright">© 2026 Raúl Badillo Rodríguez</p>
+    </footer>
+  </body>
+</html>
